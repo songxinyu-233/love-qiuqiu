@@ -39,7 +39,7 @@ npm run dev
 
 - 如果部署在 **Vercel** 并配置了服务端环境变量 `MOONSHOT_API_KEY`，页面会调用同源的 `/api/chat`（Moonshot/Kimi）生成引导语和开场白。
 - 如果部署在 **GitHub Pages** 这类纯静态环境，没有服务端，页面会自动使用本地备选引导问题，不会报错。
-- 若前端在 Pages、AI 接口在别处，可以设置 `VITE_AI_ENDPOINT=https://你的后端地址/api/chat` 后重新构建。
+- 若前端在 Pages、AI 接口在别处，可以在仓库的 **Settings → Secrets and variables → Actions → Variables** 添加 `VITE_AI_ENDPOINT=https://你的后端地址/api/chat`，然后重新运行部署工作流（或推送一次提交触发构建）。
 - **不要把任何 API Key 写进前端代码或提交到仓库。** 原仓库 README / `部署到网络.bat` 中公开过的 Moonshot Key 已从本副本移除；如你曾使用过它，请立即到 Moonshot 控制台吊销并重新申请。
 
 ## ☁️ 部署

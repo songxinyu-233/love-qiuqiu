@@ -35,6 +35,9 @@ jobs:
         run: npm ci --no-audit --no-fund
 
       - name: Build
+        env:
+          VITE_AI_ENDPOINT: ${{ vars.VITE_AI_ENDPOINT }}
+          VITE_MQTT_URL: ${{ vars.VITE_MQTT_URL }}
         run: npm run build
 
       - name: Upload Pages artifact
